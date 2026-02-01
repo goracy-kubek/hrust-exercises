@@ -1,0 +1,636 @@
+exercises:
+  - id: 13571
+    name: "Упражнение №1"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 360
+        mistake: 1
+        image: "https://i.imgur.com/GM7FYxR.png"
+      - rank: "Маньяк"
+        speed: 460
+        mistake: 1
+        image: "https://i.imgur.com/yEajMRl.png"
+      - rank: "Супермен"
+        speed: 550
+        mistake: 1
+        image: "https://i.imgur.com/YtcEMZt.png"
+      - rank: "Кибергонщик"
+        speed: 650
+        mistake: 1
+        image: "https://i.imgur.com/Z4fASnv.png"
+      - rank: "Экстракибер"
+        speed: 740
+        mistake: 1
+        image: "https://i.imgur.com/IwpUfgP.png"
+      - rank: "Тахион"
+        speed: 820
+        mistake: 1
+        image: "https://i.imgur.com/JtQAOXO.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/sQqPYQB.png"
+
+  - id: 13572
+    name: "Упражнение №2"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 350
+        mistake: 1
+        image: "https://i.imgur.com/JbV0w9v.png"
+      - rank: "Маньяк"
+        speed: 450
+        mistake: 1
+        image: "https://i.imgur.com/cMOG18k.png"
+      - rank: "Супермен"
+        speed: 520
+        mistake: 1
+        image: "https://i.imgur.com/XQGOdpR.png"
+      - rank: "Кибергонщик"
+        speed: 620
+        mistake: 1
+        image: "https://i.imgur.com/nnOhVaU.png"
+      - rank: "Экстракибер"
+        speed: 720
+        mistake: 1
+        image: "https://i.imgur.com/Yq4Y89C.png"
+      - rank: "Тахион"
+        speed: 820
+        mistake: 1
+        image: "https://i.imgur.com/vznSgD8.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/CtONIMH.png"
+
+  - id: 13573
+    name: "Упражнение №3"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 360
+        image: "https://i.imgur.com/xDO3QVO.png"
+      - rank: "Маньяк"
+        speed: 450
+        image: "https://i.imgur.com/bAB1XDE.png"
+      - rank: "Супермен"
+        speed: 520
+        image: "https://i.imgur.com/7Tg1vGp.png"
+      - rank: "Кибергонщик"
+        speed: 580
+        image: "https://i.imgur.com/KVup98G.png"
+      - rank: "Экстракибер"
+        speed: 640
+        image: "https://i.imgur.com/YYWWxiJ.png"
+      - rank: "Тахион"
+        speed: 710
+        image: "https://i.imgur.com/K1qp69c.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/qKlfRm1.png"
+
+  - id: 13574
+    name: "Упражнение №4"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 360
+        image: "https://i.imgur.com/j7pY7HB.png"
+      - rank: "Маньяк"
+        speed: 470
+        image: "https://i.imgur.com/h7RFkmw.png"
+      - rank: "Супермен"
+        speed: 560
+        image: "https://i.imgur.com/FxVhrLq.png"
+      - rank: "Кибергонщик"
+        speed: 660
+        image: "https://i.imgur.com/XF35GFC.png"
+      - rank: "Экстракибер"
+        speed: 760
+        image: "https://i.imgur.com/MAr3IbZ.png"
+      - rank: "Тахион"
+        speed: 860
+        image: "https://i.imgur.com/CoGcNcD.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/qhroUuC.png"
+
+  - id: 13583
+    name: "Упражнение №5"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 350
+        image: "https://i.imgur.com/t6KK66v.png"
+      - rank: "Маньяк"
+        speed: 420
+        image: "https://i.imgur.com/FJpFAOm.png"
+      - rank: "Супермен"
+        speed: 510
+        image: "https://i.imgur.com/SVx4pn7.png"
+      - rank: "Кибергонщик"
+        speed: 600
+        image: "https://i.imgur.com/vXUEA46.png"
+      - rank: "Экстракибер"
+        speed: 670
+        image: "https://i.imgur.com/0wNJAjj.png"
+      - rank: "Тахион"
+        speed: 750
+        image: "https://i.imgur.com/HBO07ng.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/K25HjtG.png"
+
+  - id: 13584
+    name: "Упражнение №6"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 330
+        image: "https://i.imgur.com/TkzNZzk.png"
+      - rank: "Маньяк"
+        speed: 430
+        image: "https://i.imgur.com/4bBMI9b.png"
+      - rank: "Супермен"
+        speed: 500
+        image: "https://i.imgur.com/9MMvKSb.png"
+      - rank: "Кибергонщик"
+        speed: 580
+        image: "https://i.imgur.com/XcBaOFf.png"
+      - rank: "Экстракибер"
+        speed: 660
+        image: "https://i.imgur.com/so2CJ1t.png"
+      - rank: "Тахион"
+        speed: 740
+        image: "https://i.imgur.com/ETL2npT.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/NJXwMi4.png"
+
+  - id: 13585
+    name: "Упражнение №7"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 340
+        image: "https://i.imgur.com/Tzzl8fP.png"
+      - rank: "Маньяк"
+        speed: 430
+        image: "https://i.imgur.com/RQ6HiCY.png"
+      - rank: "Супермен"
+        speed: 500
+        image: "https://i.imgur.com/Fhr5JXM.png"
+      - rank: "Кибергонщик"
+        speed: 600
+        image: "https://i.imgur.com/3KhjIQF.png"
+      - rank: "Экстракибер"
+        speed: 700
+        image: "https://i.imgur.com/4QYKMf7.png"
+      - rank: "Тахион"
+        speed: 800
+        image: "https://i.imgur.com/v8LTzeY.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/LPNPXMO.png"
+
+  - id: 13654
+    name: "Упражнение №8"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 280
+        image: "https://i.imgur.com/MXrVIzN.png"
+      - rank: "Маньяк"
+        speed: 370
+        image: "https://i.imgur.com/tXyEMjY.png"
+      - rank: "Супермен"
+        speed: 430
+        image: "https://i.imgur.com/RDhvvpb.png"
+      - rank: "Кибергонщик"
+        speed: 490
+        image: "https://i.imgur.com/GhgwUlp.png"
+      - rank: "Экстракибер"
+        speed: 550
+        image: "https://i.imgur.com/Ti3rH5J.png"
+      - rank: "Тахион"
+        speed: 610
+        image: "https://i.imgur.com/WB3ENLK.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/zJHxSA8.png"
+
+  - id: 13656
+    name: "Упражнение №9"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 200
+        image: "https://i.imgur.com/dJQBk7c.png"
+      - rank: "Маньяк"
+        speed: 250
+        image: "https://i.imgur.com/X10EezY.png"
+      - rank: "Супермен"
+        speed: 320
+        image: "https://i.imgur.com/r2MwcqF.png"
+      - rank: "Кибергонщик"
+        speed: 370
+        image: "https://i.imgur.com/QJR1qJU.png"
+      - rank: "Экстракибер"
+        speed: 420
+        image: "https://i.imgur.com/ynn4FWU.png"
+      - rank: "Тахион"
+        speed: 500
+        image: "https://i.imgur.com/SWMGrvu.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/wcRPbLa.png"
+
+  - id: 13659
+    name: "Упражнение №10"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 360
+        image: "https://i.imgur.com/OgycVZr.png"
+      - rank: "Маньяк"
+        speed: 460
+        image: "https://i.imgur.com/SJvsE5N.png"
+      - rank: "Супермен"
+        speed: 540
+        image: "https://i.imgur.com/j8Ir1Eb.png"
+      - rank: "Кибергонщик"
+        speed: 640
+        image: "https://i.imgur.com/0CjGRRR.png"
+      - rank: "Экстракибер"
+        speed: 740
+        image: "https://i.imgur.com/XbHAu2x.png"
+      - rank: "Тахион"
+        speed: 830
+        image: "https://i.imgur.com/MWlYQHl.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/7tF7loD.png"
+
+  - id: 13661
+    name: "Упражнение №11"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 330
+        image: "https://i.imgur.com/5QHWW3X.png"
+      - rank: "Маньяк"
+        speed: 390
+        image: "https://i.imgur.com/dZM5Obo.png"
+      - rank: "Супермен"
+        speed: 480
+        image: "https://i.imgur.com/qcP3lB8.png"
+      - rank: "Кибергонщик"
+        speed: 580
+        image: "https://i.imgur.com/pjkWjgI.png"
+      - rank: "Экстракибер"
+        speed: 680
+        image: "https://i.imgur.com/yTWaU2f.png"
+      - rank: "Тахион"
+        speed: 780
+        image: "https://i.imgur.com/wUXznwl.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/B0134Re.png"
+
+  - id: 13663
+    name: "Упражнение №12"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 340
+        image: "https://i.imgur.com/VL6sgjp.png"
+      - rank: "Маньяк"
+        speed: 400
+        image: "https://i.imgur.com/RXHyWNl.png"
+      - rank: "Супермен"
+        speed: 520
+        image: "https://i.imgur.com/s1RnHR6.png"
+      - rank: "Кибергонщик"
+        speed: 620
+        image: "https://i.imgur.com/CsgPRDT.png"
+      - rank: "Экстракибер"
+        speed: 720
+        image: "https://i.imgur.com/30L8oiV.png"
+      - rank: "Тахион"
+        speed: 850
+        image: "https://i.imgur.com/Y02ipCl.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/s2rHDZP.png"
+
+  - id: 13664
+    name: "Упражнение №13"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 350
+        image: "https://i.imgur.com/uEXInoT.png"
+      - rank: "Маньяк"
+        speed: 450
+        image: "https://i.imgur.com/xUq0vhe.png"
+      - rank: "Супермен"
+        speed: 550
+        image: "https://i.imgur.com/Z5Idxnd.png"
+      - rank: "Кибергонщик"
+        speed: 670
+        image: "https://i.imgur.com/mQcxZyX.png"
+      - rank: "Экстракибер"
+        speed: 800
+        image: "https://i.imgur.com/2LtgIh3.png"
+      - rank: "Тахион"
+        speed: 900
+        image: "https://i.imgur.com/FVz4Bqw.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/ZlwNd9y.png"
+
+  - id: 16346
+    name: "Упражнение №14"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 340
+        image: "https://i.imgur.com/t0IUXo4.png"
+      - rank: "Маньяк"
+        speed: 420
+        image: "https://i.imgur.com/QkUI1jV.png"
+      - rank: "Супермен"
+        speed: 490
+        image: "https://i.imgur.com/FPcKwY2.png"
+      - rank: "Кибергонщик"
+        speed: 580
+        image: "https://i.imgur.com/yriiarB.png"
+      - rank: "Экстракибер"
+        speed: 670
+        image: "https://i.imgur.com/JNMCmjr.png"
+      - rank: "Тахион"
+        speed: 750
+        image: "https://i.imgur.com/EzJKv1z.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/KxVQWHj.png"
+
+  - id: 16759
+    name: "Упражнение №15"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 370
+        image: "https://i.imgur.com/9m9M4uO.png"
+      - rank: "Маньяк"
+        speed: 440
+        image: "https://i.imgur.com/eCEkMAX.png"
+      - rank: "Супермен"
+        speed: 550
+        image: "https://i.imgur.com/IhhdsCx.png"
+      - rank: "Кибергонщик"
+        speed: 630
+        image: "https://i.imgur.com/p7ptaqH.png"
+      - rank: "Экстракибер"
+        speed: 730
+        image: "https://i.imgur.com/QPBehyj.png"
+      - rank: "Тахион"
+        speed: 830
+        image: "https://i.imgur.com/kcYmd0A.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/HPYAwD7.png"
+
+  - id: 16762
+    name: "Упражнение №16"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 370
+        image: "https://i.imgur.com/heHjq71.png"
+      - rank: "Маньяк"
+        speed: 470
+        image: "https://i.imgur.com/W0Q0GOa.png"
+      - rank: "Супермен"
+        speed: 570
+        image: "https://i.imgur.com/HYRBO2g.png"
+      - rank: "Кибергонщик"
+        speed: 670
+        image: "https://i.imgur.com/ReBExFN.png"
+      - rank: "Экстракибер"
+        speed: 780
+        image: "https://i.imgur.com/K3Ja1q6.png"
+      - rank: "Тахион"
+        speed: 880
+        image: "https://i.imgur.com/lFRh9Xp.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/qgO3Ped.png"
+
+  - id: 17495
+    name: "Упражнение №17"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 339
+        image: "https://i.imgur.com/5XtzRA6.png"
+      - rank: "Маньяк"
+        speed: 441
+        image: "https://i.imgur.com/Zp4AoR5.png"
+      - rank: "Супермен"
+        speed: 500
+        image: "https://i.imgur.com/03DZ0OD.png"
+      - rank: "Кибергонщик"
+        speed: 600
+        image: "https://i.imgur.com/n9AlOdC.png"
+      - rank: "Экстракибер"
+        speed: 700
+        image: "https://i.imgur.com/i4wJNIp.png"
+      - rank: "Тахион"
+        speed: 800
+        image: "https://i.imgur.com/BZx7UtT.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/JRtvmZI.png"
+
+  - id: 17497
+    name: "Упражнение №18"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 350
+        image: "https://i.imgur.com/RZEfa3s.png"
+      - rank: "Маньяк"
+        speed: 450
+        image: "https://i.imgur.com/rML2BMp.png"
+      - rank: "Супермен"
+        speed: 520
+        image: "https://i.imgur.com/uHqcmFx.png"
+      - rank: "Кибергонщик"
+        speed: 600
+        image: "https://i.imgur.com/NCQiHsR.png"
+      - rank: "Экстракибер"
+        speed: 680
+        image: "https://i.imgur.com/eNnGdDw.png"
+      - rank: "Тахион"
+        speed: 770
+        image: "https://i.imgur.com/2a3Bn4q.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/Q6GXO0z.png"
+
+  - id: 17498
+    name: "Упражнение №19"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 330
+        image: "https://i.imgur.com/MLOb54T.png"
+      - rank: "Маньяк"
+        speed: 420
+        image: "https://i.imgur.com/eeDzKJ4.png"
+      - rank: "Супермен"
+        speed: 480
+        image: "https://i.imgur.com/Xfxsrco.png"
+      - rank: "Кибергонщик"
+        speed: 550
+        image: "https://i.imgur.com/QACC9JB.png"
+      - rank: "Экстракибер"
+        speed: 630
+        image: "https://i.imgur.com/rtarV6T.png"
+      - rank: "Тахион"
+        speed: 720
+        image: "https://i.imgur.com/Mm4RkzB.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/DDXqGHy.png"
+
+  - id: 17499
+    name: "Упражнение №20"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 350
+        image: "https://i.imgur.com/W7YHKkf.png"
+      - rank: "Маньяк"
+        speed: 420
+        image: "https://i.imgur.com/Ht58QSH.png"
+      - rank: "Супермен"
+        speed: 520
+        image: "https://i.imgur.com/EnEAa86.png"
+      - rank: "Кибергонщик"
+        speed: 620
+        image: "https://i.imgur.com/1Iw4h8O.png"
+      - rank: "Экстракибер"
+        speed: 720
+        image: "https://i.imgur.com/GjZY3bR.png"
+      - rank: "Тахион"
+        speed: 820
+        image: "https://i.imgur.com/2XUdsEu.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/oSbuVM5.png"
+
+  - id: 32013
+    name: "Упражнение №21"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 340
+        image: "https://i.imgur.com/2RCNzCN.png"
+      - rank: "Маньяк"
+        speed: 430
+        image: "https://i.imgur.com/sRfUjE4.png"
+      - rank: "Супермен"
+        speed: 500
+        image: "https://i.imgur.com/TIX7uet.png"
+      - rank: "Кибергонщик"
+        speed: 580
+        image: "https://i.imgur.com/k60nmHJ.png"
+      - rank: "Экстракибер"
+        speed: 640
+        image: "https://i.imgur.com/6fwBreh.png"
+      - rank: "Тахион"
+        speed: 710
+        image: "https://i.imgur.com/qW56Yif.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/wqHC0Rc.png"
+
+  - id: 32014
+    name: "Упражнение №22"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 370
+        image: "https://i.imgur.com/i5YMtU8.png"
+      - rank: "Маньяк"
+        speed: 470
+        image: "https://i.imgur.com/3xfekby.png"
+      - rank: "Супермен"
+        speed: 560
+        image: "https://i.imgur.com/fYSigf1.png"
+      - rank: "Кибергонщик"
+        speed: 660
+        image: "https://i.imgur.com/PGxQ7v0.png"
+      - rank: "Экстракибер"
+        speed: 760
+        image: "https://i.imgur.com/XQETcru.png"
+      - rank: "Тахион"
+        speed: 860
+        image: "https://i.imgur.com/Vey8mmz.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/q2TH2Ra.png"
+
+  - id: 32015
+    name: "Упражнение №23"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 270
+        image: "https://i.imgur.com/RcU16nl.png"
+      - rank: "Маньяк"
+        speed: 330
+        image: "https://i.imgur.com/BinniPv.png"
+      - rank: "Супермен"
+        speed: 400
+        image: "https://i.imgur.com/9ONAR3q.png"
+      - rank: "Кибергонщик"
+        speed: 470
+        image: "https://i.imgur.com/s1roPvh.png"
+      - rank: "Экстракибер"
+        speed: 550
+        image: "https://i.imgur.com/LlZHSkC.png"
+      - rank: "Тахион"
+        speed: 650
+        image: "https://i.imgur.com/4SX7o6W.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/006ylHq.png"
+
+  - id: 32016
+    name: "Упражнение заключительное"
+    rankinfos:
+      - rank: "Гонщик"
+        speed: 400
+        image: "https://i.imgur.com/D6MYqn0.png"
+      - rank: "Маньяк"
+        speed: 500
+        image: "https://i.imgur.com/aYKKctq.png"
+      - rank: "Супермен"
+        speed: 600
+        image: "https://i.imgur.com/qvIBCNV.png"
+      - rank: "Кибергонщик"
+        speed: 700
+        image: "https://i.imgur.com/qTWOtN9.png"
+      - rank: "Экстракибер"
+        speed: 800
+        image: "https://i.imgur.com/ZnPU947.png"
+      - rank: "Тахион"
+        speed: 900
+        image: "https://i.imgur.com/cQqT4fe.png"
+      - rank: "Пройдено!"
+        speed: 2147483648
+        mistake: 0
+        image: "https://i.imgur.com/FSm4K8j.png"
